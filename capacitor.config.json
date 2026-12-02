@@ -1,0 +1,6 @@
+{
+  "appId": "com.owzain.socialscheduler",
+  "appName": "OWZAIN Social Scheduler",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
